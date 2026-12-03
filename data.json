@@ -2077,7 +2077,7 @@
     "stoffart": "Webware",
     "groesse": "2–20 / 18–34 (A-H Cup)",
     "format": "PDF",
-    "status": "Vorhanden",
+    "status": "Wunschliste",
     "link": "https://charmpatterns.com/shop/study-hall-dress/",
     "bild": "https://enibas-gh.github.io/Schnittmuster/bilder/Study_Hall_Dress.jpg",
     "modelskizze": "https://enibas-gh.github.io/Schnittmuster/modelskizzen/study_hall-March-d001-1024x528.png",
@@ -2333,15 +2333,15 @@
     "zielgruppe": "Damen",
     "oberkategorie": "Oberteil",
     "typ": "Top",
-    "stoffart": "Kunstleder",
+    "stoffart": "",
     "groesse": "2-20 / 18-34 (A-H Cup)",
     "format": "PDF",
-    "status": "Vorhanden",
+    "status": "Wunschliste",
     "link": "https://charmpatterns.com/shop/las-vegas-halter-top-and-bodice/",
     "bild": "https://enibas-gh.github.io/Schnittmuster/bilder/Las_Vegas_Halter_Top.jpg",
+    "modelskizze": "https://enibas-gh.github.io/Schnittmuster/modelskizzen/LasVegasHalterTop_Skizze.jpg",
     "notizen": "",
-    "id": "mo3xfi657cmyclm652s",
-    "modelskizze": "https://enibas-gh.github.io/Schnittmuster/modelskizzen/LasVegasHalterTop_Skizze.jpg"
+    "id": "mo3xfi657cmyclm652s"
   },
   {
     "name": "Lorelei Gown",
@@ -2370,12 +2370,12 @@
     "stoffart": "Webware",
     "groesse": "2–20 / 18–34 (A-H Cup)",
     "format": "PDF",
-    "status": "Vorhanden",
+    "status": "Wunschliste",
     "link": "https://charmpatterns.com/shop/make-do-and-mend-dress/",
     "bild": "https://enibas-gh.github.io/Schnittmuster/bilder/Make_Do_and_Mend_Dress.jpg",
+    "modelskizze": "https://enibas-gh.github.io/Schnittmuster/modelskizzen/Make-Do-and-Mend-Dress-Line-Art-925x1024.png",
     "notizen": "",
-    "id": "mo3xfi659gm9h6w4gv9",
-    "modelskizze": "https://enibas-gh.github.io/Schnittmuster/modelskizzen/Make-Do-and-Mend-Dress-Line-Art-925x1024.png"
+    "id": "mo3xfi659gm9h6w4gv9"
   },
   {
     "name": "Make Do and Mend Overalls",
